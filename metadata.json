@@ -1,0 +1,6 @@
+{
+  "name": "Binaas Vision — خولا ژیرییا دەستکرد (AI)",
+  "description": "بینینی ڕاستەوخۆی بەرنامەی خولی ژیرییا دەستکرد (AI) بە بێ داگرتن — Binaas Vision",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
